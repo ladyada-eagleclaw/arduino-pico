@@ -18,8 +18,8 @@
 #define NEOPIXEL_POWER (9u)
 
 // Active low; configure both buttons with INPUT_PULLUP.
-#define PIN_BUTTON_NIGHT (16u)
-#define PIN_BUTTON_SCENE (17u)
+#define PIN_BUTTON_NIGHT (17u)
+#define PIN_BUTTON_SCENE (16u)
 
 // Switched battery voltage through a 100k/100k divider (multiply by 2).
 #define PIN_VOLTAGE_MONITOR (29u)
